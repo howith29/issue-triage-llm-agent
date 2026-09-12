@@ -1,0 +1,2 @@
+ollama>=0.6.2
+openpyxl>=3.1.5

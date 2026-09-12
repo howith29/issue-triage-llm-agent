@@ -1,0 +1,49 @@
+{
+  "model": "qwen2.5:3b-instruct-q4_K_M",
+  "total": 76,
+  "tool_call_success": 71,
+  "tool_call_rate": 93.4,
+  "total_elapsed_sec": 269.3,
+  "avg_elapsed_sec": 3.54,
+  "report": "triage.xlsx",
+  "labeled": 64,
+  "team_correct": 55,
+  "team_accuracy": 85.9,
+  "by_team": {
+    "QC팀": {
+      "correct": 11,
+      "total": 16,
+      "rate": 68.8
+    },
+    "개발팀": {
+      "correct": 16,
+      "total": 16,
+      "rate": 100.0
+    },
+    "기획팀": {
+      "correct": 15,
+      "total": 16,
+      "rate": 93.8
+    },
+    "모델팀": {
+      "correct": 13,
+      "total": 16,
+      "rate": 81.2
+    }
+  },
+  "by_style": {
+    "raw": {
+      "correct": 25,
+      "total": 32,
+      "rate": 78.1
+    },
+    "ticket": {
+      "correct": 30,
+      "total": 32,
+      "rate": 93.8
+    }
+  },
+  "ambiguous_total": 9,
+  "ambiguous_detected": 1,
+  "ambiguous_rate": 11.1
+}
